@@ -16,8 +16,8 @@ Rust port of [jeffersongoncalves/laravel-gdpr-consent](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-gdpr = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr" }
-laravel-rust-gdpr-consent = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-consent" }
+laravel-rust-gdpr = "0.1"
+laravel-rust-gdpr-consent = "0.1"
 ```
 
 ```rust
